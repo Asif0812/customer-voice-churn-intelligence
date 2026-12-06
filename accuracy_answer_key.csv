@@ -1,0 +1,31 @@
+review_id,Rating,Recommended IND,sentiment,topic,churn_risk,reason
+386,1,0,Negative,Size & Fit,High,"Horrible fit, not true to size, tight camisole underneath."
+121,3,0,Negative,Size & Fit,High,"Item received was mislabeled and extremely small, looking ridiculous."
+98,1,0,Negative,Comfort,High,"Overpriced, uncomfortable, and caused bruises from zipper."
+470,2,0,Neutral,Size & Fit,Medium,Kept the item despite strange fit and thin material.
+111,2,0,Negative,Style & Look,High,Customer is returning the item due to a bad design flaw.
+51,1,0,Negative,Quality & Material,High,"Thin, cheap quality and poor elastic fit."
+192,4,1,Positive,Quality & Material,Low,"High quality tank, minor concerns about stretching over time."
+173,5,1,Positive,Quality & Material,Low,"Beautiful colors, impressive construction, and vintage-like material."
+457,5,1,Positive,Color,Low,Color and fit are much prettier than photographed.
+64,5,1,Positive,Comfort,Low,"Found the sale dress very comfortable, flattering, and of good thickness."
+220,3,0,Negative,Color,High,"Wrong colors received compared to photo, returning item."
+158,3,1,Negative,Size & Fit,Medium,"Not as pictured; length, sleeves, and torso fit poorly."
+282,3,0,Negative,Style & Look,High,"Poor pocket placement ruins the look, forcing a return despite good fabric."
+144,1,0,Negative,Size & Fit,High,"Unflattering, poorly proportioned fit, and returning the dress."
+256,5,1,Positive,Comfort,Low,"Wonderfully comfortable, well made, and gets many compliments."
+199,2,0,Negative,Size & Fit,High,"Stiff, boxy, and awkward fit for petite frame; returned."
+397,5,1,Positive,Size & Fit,Low,Well-shaped tee that enhances waist without clinging.
+407,4,1,Neutral,Size & Fit,Medium,"Beautiful sweater but very wide, itchy, and too big for small frame."
+246,2,0,Neutral,Style & Look,Medium,"Fits well, but too much bra shows through the lace."
+464,4,1,Positive,Style & Look,Low,"Loves the color, fit, and elegant smocking detail."
+378,2,0,Negative,Quality & Material,High,"Item arrived with a strong, hard-to-remove gasoline smell."
+399,3,1,Neutral,Style & Look,Medium,Shorter and less detailed than expected; given away.
+172,2,0,Negative,Size & Fit,High,"Good fabric quality but horrible, unflattering, and strange fit."
+72,4,1,Positive,Size & Fit,Low,"Fabulous, true-to-size fit despite a minor lining visibility issue at neckline."
+107,4,1,Positive,Comfort,Low,"Dress is comfortable and fits well, with only a minor note on length."
+452,1,0,Negative,Style & Look,High,Poncho looked like a stretched out emergency blanket.
+241,4,1,Neutral,Size & Fit,Low,"Likes material and fit after sizing up, but zipper is tight."
+115,5,1,Positive,Price & Value,Low,"Initially hesitant about price, but very glad she bought the well-fitting jeans."
+198,1,0,Negative,Style & Look,High,"One of the worst shirts, huge, short, and wide."
+443,3,1,Neutral,Quality & Material,High,"Stunning and soft, but arrived with holes and delicate fabric."

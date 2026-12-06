@@ -1,0 +1,3002 @@
+{
+ "1": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Pants run large, but customer finds them comfortable and versatile."
+ },
+ "2": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Extremely low quality, coarse fabric, returned item."
+ },
+ "3": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs large, but customer loves the warm quality and fit."
+ },
+ "4": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Fabric feels cheap and thin, but keeping because of design."
+ },
+ "5": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Ruching made it look unflattering, did not work."
+ },
+ "6": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Details unexpected, but sweater is darling and soft."
+ },
+ "7": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Sizing off in white, but will reorder usual size."
+ },
+ "8": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Awful material, shows every wrinkle and line."
+ },
+ "9": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Hideous, restricting, misleading color and very disappointed."
+ },
+ "10": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Happy with fabric, colors, and flowy fit."
+ },
+ "11": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Odd fit, could not get over head, returned."
+ },
+ "12": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Pleated top made bust look huge, very disappointed."
+ },
+ "13": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Great fit and soft fabric with a nice cami detail."
+ },
+ "14": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Cropped length was unexpected and wasted discount."
+ },
+ "15": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Petite size fit great, comfy and flattering."
+ },
+ "16": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Cute socks, very comfy, good quality."
+ },
+ "17": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Fit well, super comfy, love the color."
+ },
+ "18": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Bagged out and saggy after two wears, wants refund."
+ },
+ "19": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs big, but still really cute and comfortable."
+ },
+ "20": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the shirt, bought in several colors."
+ },
+ "21": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Flattering, comfortable, gets compliments, wears it regularly."
+ },
+ "22": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Perfect weekend look, fits true to size."
+ },
+ "23": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Well made and pretty, but extremely short in the torso."
+ },
+ "24": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Really cute, comfortable, loves the style despite thin material."
+ },
+ "25": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Heavy chemical smell, ruined after washing, disappointing quality."
+ },
+ "26": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Adorable and soft, but runs very large; will exchange."
+ },
+ "27": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Super thick, comfy, great quality, and cheap."
+ },
+ "28": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Cute dress, but top is too snug across bust."
+ },
+ "29": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Poor fabric, short length, tight shoulders, not what was expected."
+ },
+ "30": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute dress, gets compliments, but runs large."
+ },
+ "31": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Adorable if tucked in, but tiny waist and awkward pockets; exchanging."
+ },
+ "32": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Excellent tunic tee, exactly what was hoped for."
+ },
+ "33": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Love the style and breathability, though arm seams feel poor."
+ },
+ "34": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Ill-fitting, too short, and short-waisted."
+ },
+ "35": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Ran huge and then shrunk horribly after washing once."
+ },
+ "36": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Wrong color received, had to return."
+ },
+ "37": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Loves skirt, perfect length and fit."
+ },
+ "38": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Fits awfully, looks like a sack, uncomfortable neck."
+ },
+ "39": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Gorgeous style but too itchy and clingy to keep."
+ },
+ "40": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Wrong color and weird seam, returned."
+ },
+ "41": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Returned item because it did not work on body type."
+ },
+ "42": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Returned due to cheap fabric, shipping delay, and poor sewing."
+ },
+ "43": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Loves the classical look, great price with discount."
+ },
+ "44": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Returned item because style did not make sense."
+ },
+ "45": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Adorable, but dry-clean requirement is a deal killer."
+ },
+ "46": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Sorely disappointed by odd proportions and awkward shape."
+ },
+ "47": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Unflattering for curves with odd side panel design."
+ },
+ "48": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Looked too much like maternity wear."
+ },
+ "49": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute top, fits well and will get a lot of use."
+ },
+ "50": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Returned because quality declined and fit is unflattering."
+ },
+ "51": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Thin, cheap quality and poor elastic fit."
+ },
+ "52": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Lovely dress but incorrectly sized; had to exchange."
+ },
+ "53": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Material is soft, but proportions and fit were off."
+ },
+ "54": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Versatile dress that is great and has pockets."
+ },
+ "55": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Kept it, but worried about snags and poor price-value."
+ },
+ "56": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the versatile jacket, suggests sizing up."
+ },
+ "57": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Disappointed by tent-like cut, but might buy if fixed."
+ },
+ "58": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Overpriced, thin fabric, shapeless, and wrong color online."
+ },
+ "59": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Returned because bottom has too much fabric like maternity wear."
+ },
+ "60": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Looked sloppy and cheap due to nude fabric under lace."
+ },
+ "61": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Customer loves the gorgeous fair-isle details, thick wool, and styling options."
+ },
+ "62": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Customer returned both tops because they did not drape nicely over leggings."
+ },
+ "63": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Customer liked the jeans but had to return them because they ran small."
+ },
+ "64": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Found the sale dress very comfortable, flattering, and of good thickness."
+ },
+ "65": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Top is too short, wide, and sweatshirt-like, needing to be much longer."
+ },
+ "66": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Pants had small holes due to poor stitching quality, preventing purchase."
+ },
+ "67": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "True to size, sleek, flattering, lightweight, and feels great."
+ },
+ "68": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Completely unattractive shirt with a horrible fit and no redeeming qualities."
+ },
+ "69": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Sizing is too large and boxy, with raw lace edges and unexpected colors."
+ },
+ "70": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Discovered holes in expensive pants for the second time, showing poor quality."
+ },
+ "71": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Dress washes well, fits nicely after sizing down, with minor pattern fade."
+ },
+ "72": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fabulous, true-to-size fit despite a minor lining visibility issue at neckline."
+ },
+ "73": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Fabric is thinner and texture is less appealing, though the pattern is cute."
+ },
+ "74": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Dress fits well at top and hem, but is a frumpy mess in the middle."
+ },
+ "75": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Blue tee is soft, beautiful color, and thin without being see-through."
+ },
+ "76": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Easy to wear, versatile, and very comfortable shirt."
+ },
+ "77": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Mixed feelings due to awkward pant length requiring hemming despite high price."
+ },
+ "78": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Horrible fit with cheap, clingy material and a strange cut."
+ },
+ "79": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Adores the beautiful details, pattern, embroidery, and lace trim of the dress."
+ },
+ "80": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Flattering dress that fits true to size with a perfect length."
+ },
+ "81": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Very boxy design, unflattering fit, and likely to return."
+ },
+ "82": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Odd fit, offset center, and low v-neck showing bra."
+ },
+ "83": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the beautiful and chic piece."
+ },
+ "84": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Runs extremely small, forcing a sad return."
+ },
+ "85": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Arrived with a snag and thin material, returned."
+ },
+ "86": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Color is drab and different from pictures; returning."
+ },
+ "87": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Waist section had extra fabric and didn't lay well."
+ },
+ "88": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs true to size and fits perfectly."
+ },
+ "89": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Great pattern, fits well, and received compliments."
+ },
+ "90": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Beautiful fabric, but too much flowing overlay fabric, returning."
+ },
+ "91": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Price is high, but sleeves and cut make it great."
+ },
+ "92": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Perfection in look, feel, colors, and length."
+ },
+ "93": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Pretty, versatile, lovely details, and reasonably priced."
+ },
+ "94": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Versatile knit top, though elastic band is too wide."
+ },
+ "95": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Girlfriend loves it, vibrant colors, unique texture."
+ },
+ "96": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute style, but a little large and long hem line."
+ },
+ "97": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Coat back lacked shape with zero structure and excess fabric."
+ },
+ "98": {
+  "sentiment": "Negative",
+  "topic": "Comfort",
+  "churn_risk": "High",
+  "reason": "Overpriced, uncomfortable, and caused bruises from zipper."
+ },
+ "99": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Nice flattering top, white is slightly see-through though."
+ },
+ "100": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Dress is extremely short, showing underwear, causing disappointment."
+ },
+ "101": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Romper ripped and frayed quickly; customer is very disappointed and expected better quality."
+ },
+ "102": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the beautiful dress, bohemian style, and fabric quality."
+ },
+ "103": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Jeans are way too large, wasted shipping money, and customer vows not to buy again."
+ },
+ "104": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Cute and fits well, but returned due to length, color, and sleeve preference."
+ },
+ "105": {
+  "sentiment": "Positive",
+  "topic": "Color",
+  "churn_risk": "Low",
+  "reason": "Gorgeous colors, true to size with a nice baggy fit and comfortable fabric."
+ },
+ "106": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Jeans ripped at the crotch after minimal wear and washing; very disappointed."
+ },
+ "107": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Dress is comfortable and fits well, with only a minor note on length."
+ },
+ "108": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Great quality top, but too short for a long-waisted customer who had to return it."
+ },
+ "109": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Likes the dress style for summer, but notes it is unlined and sheer."
+ },
+ "110": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Shirt color is denim blue instead of grey, runs too large, and customer hates it."
+ },
+ "112": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the beautiful, classic, and figure-flattering black dress."
+ },
+ "113": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Pants fit at waist but are too tight on calves and wrong length; being returned."
+ },
+ "114": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Loved the look, but the fabric snagged and developed a hole within half a day."
+ },
+ "115": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Initially hesitant about price, but very glad she bought the well-fitting jeans."
+ },
+ "116": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Top accentuated broad shoulders unfavorably and was returned."
+ },
+ "117": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Poor quality zipper, unattractive drape, and being returned due to disappointment."
+ },
+ "118": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Lightweight and comfortable for summer, but strange design and mediocre quality."
+ },
+ "119": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Partially sewn-in slip did not sit properly, making the dress unwearable for her."
+ },
+ "120": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Jeans look completely different from online pictures, wrong rise, and bad fit."
+ },
+ "121": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Item received was mislabeled and extremely small, looking ridiculous."
+ },
+ "122": {
+  "sentiment": "Negative",
+  "topic": "Comfort",
+  "churn_risk": "High",
+  "reason": "Fabric is stiff, uncomfortable, poor fit, and long sleeves detract from look."
+ },
+ "123": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Shirt ran large like a t-shirt and was returned due to sizing."
+ },
+ "124": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Material was comfy, but even sizing down made it billow like a tent."
+ },
+ "125": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute top with nice texture, but cut too short and wide."
+ },
+ "126": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Great fabric, but large keyhole and wide neck expose bra straps."
+ },
+ "127": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Very flattering, saturated color, stretchy, comfortable fit on an hourglass frame."
+ },
+ "128": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Even xxs petite looked too boxy and baggy."
+ },
+ "129": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Sweater is very long and fits like a dress."
+ },
+ "130": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Fair price on sale, nice color, sheer but manageable with a cami."
+ },
+ "131": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Lace strips look cheap, uninspiring pattern, and disappointing boxy fit."
+ },
+ "132": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Fabric bled extensively with cold water wash despite loving the dress."
+ },
+ "133": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "High quality soft cashmere, sizing down gave a perfect fit."
+ },
+ "134": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric was subpar with multiple severe snags on multiple skirts."
+ },
+ "135": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Cute style and ruffles, but too sheer and slightly small."
+ },
+ "136": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Strange fit with very long arms and tight shoulders and underarms."
+ },
+ "137": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Material was too stretchy like pajama jeans instead of actual denim."
+ },
+ "138": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Extremely hard to get over head, tight armholes, and strangled the neck."
+ },
+ "139": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Manufacturing defect with only one sleeve properly folded and sewed."
+ },
+ "140": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Dingy off-white color and see-through fabric led to a return."
+ },
+ "141": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Wrong fabric description, looks cheap, and customer returned it."
+ },
+ "142": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Color and fabric texture were disappointing; returning the top."
+ },
+ "143": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Dress was perfect, beautiful, and received compliments from strangers."
+ },
+ "144": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Unflattering, poorly proportioned fit, and returning the dress."
+ },
+ "145": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Awkward fit and extra material at the waist."
+ },
+ "146": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Bottom poofed out, poor fit, and wrong material."
+ },
+ "147": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Dress ripped open on the first wear; poor quality."
+ },
+ "148": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Jacket runs very large and sloppy despite loving it."
+ },
+ "149": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Fabric is nice, but the pants are unflattering and squat."
+ },
+ "150": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Comfortable material, great cut, bought two in different colors."
+ },
+ "151": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "See-through, odd design, not worth the price, and returned."
+ },
+ "152": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too boxy, did not fit like the model, and returned."
+ },
+ "153": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Disappointed that the back of the blouse is plain."
+ },
+ "154": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Material is too delicate and already torn and frayed."
+ },
+ "155": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Great fit, style, and new favorite fall pants."
+ },
+ "156": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Gorgeous, top-notch quality, and true to size fit."
+ },
+ "157": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Too tight in strange ways and did not fit."
+ },
+ "158": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Not as pictured; length, sleeves, and torso fit poorly."
+ },
+ "159": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Stunning material, high quality, comfortable, and flattering fit."
+ },
+ "160": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Short arms and unfinished jagged neckline with loose stitching."
+ },
+ "161": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Dress fit like a tent and ruffles annoyed her; returning."
+ },
+ "162": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "A bit short for tall frame, but keeping because it gets compliments."
+ },
+ "163": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits perfectly, beautiful color, very flattering and comfortable."
+ },
+ "164": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Cute design but too hard to put on and take off."
+ },
+ "165": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits perfectly, flattering waist band and great length."
+ },
+ "166": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Feminine, comfortable, moves beautifully, and versatile for all year."
+ },
+ "167": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Extremely boxy and oversized, unflattering color and shape."
+ },
+ "168": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Lost color after first wash; returning the shorts."
+ },
+ "169": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Effortlessly chic dress, perfect for casual wear year round."
+ },
+ "170": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Much too large and hung like a heavy sack."
+ },
+ "171": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Unflattering pleats and poorly proportioned shoulders."
+ },
+ "172": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Good fabric quality but horrible, unflattering, and strange fit."
+ },
+ "173": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Beautiful colors, impressive construction, and vintage-like material."
+ },
+ "174": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Good fit and color, but cheap and slightly see-through material."
+ },
+ "175": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Way too much fabric, felt overwhelming and like pajamas."
+ },
+ "176": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Sizing down still resulted in a top that was way too short."
+ },
+ "177": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Gorgeous fabric, but awkward length proportions lacked tailoring."
+ },
+ "178": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Bottom tier of lace makes the dress look frumpy."
+ },
+ "179": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Material looks like a cheap Halloween costume; returning."
+ },
+ "180": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Great color, simple design, comfortable flow, and slender sleeves."
+ },
+ "181": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Customer loves the dress and style, advises sizing down."
+ },
+ "182": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Returned immediately due to unflattering fit not matching description."
+ },
+ "183": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Loves the dress, slightly snug in usual size."
+ },
+ "184": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Beautiful material but returned due to unflattering, boxy fit."
+ },
+ "185": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Loves the skirt, well made and fits normally."
+ },
+ "186": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Well made but way too big and shapeless, returning it."
+ },
+ "187": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Loves the piece overall, needed to size up for chest."
+ },
+ "188": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Beautiful material, but does not close in chest area; returning."
+ },
+ "189": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Unflattering shape and stuffy material, made customer look fat."
+ },
+ "190": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Nice quality but too baggy and boxy all the way down."
+ },
+ "191": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Incredible sundress, runs slightly small and more yellow."
+ },
+ "192": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "High quality tank, minor concerns about stretching over time."
+ },
+ "193": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Great flattering dress, true to size, received many compliments."
+ },
+ "194": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Beautiful fabric but tent-like fit on small frame; returning."
+ },
+ "195": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Terrible cut and color, nothing like picture; returning."
+ },
+ "196": {
+  "sentiment": "Negative",
+  "topic": "Price & Value",
+  "churn_risk": "Medium",
+  "reason": "Fit issues with elastic waist, not worth current price."
+ },
+ "197": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Poor quality, loose, and disproportionate in neck and arms."
+ },
+ "198": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "One of the worst shirts, huge, short, and wide."
+ },
+ "199": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Stiff, boxy, and awkward fit for petite frame; returned."
+ },
+ "200": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute sweatshirt but runs small; exchanging for a larger size."
+ },
+ "201": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Customer loves the fit and bought multiple colors."
+ },
+ "202": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Unflattering tent-like cut, item was returned."
+ },
+ "203": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Defective cut makes the skirt hang off-center."
+ },
+ "204": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric is too thin and delicate to last."
+ },
+ "205": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Developed a hole after a month, poor quality."
+ },
+ "206": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Pants stretched out completely after twenty minutes of wear."
+ },
+ "207": {
+  "sentiment": "Negative",
+  "topic": "Comfort",
+  "churn_risk": "Medium",
+  "reason": "Metallic threads are scratchy and irritating to the skin."
+ },
+ "208": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Horrible stretch and sagging after a few hours of wear."
+ },
+ "209": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Customer is satisfied and recommends both purchased jackets."
+ },
+ "210": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Likes the dress overall despite wishing for more shape."
+ },
+ "211": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Looked like a lab coat, styling did not work."
+ },
+ "212": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Empire waist is too high, resulted in a return."
+ },
+ "213": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs huge but customer loves the sweater anyway."
+ },
+ "214": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Top was unflattering and looked like maternity wear."
+ },
+ "215": {
+  "sentiment": "Neutral",
+  "topic": "Price & Value",
+  "churn_risk": "Medium",
+  "reason": "Average tank top, expected more for the price."
+ },
+ "216": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs very tight, customer is exchanging for a medium."
+ },
+ "217": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Shirt is far too short for tall people."
+ },
+ "218": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Defective zipper juts out, forced a return."
+ },
+ "219": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Just shares measurements and fit photo without complaint."
+ },
+ "220": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Wrong colors received compared to photo, returning item."
+ },
+ "221": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the pretty embroidery and versatile flattering design."
+ },
+ "222": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Jeans had poor fit, strange hip puffiness, and are being returned."
+ },
+ "223": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Top shrinks significantly after washing and is being returned."
+ },
+ "224": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Item is way too big and customer is returning it."
+ },
+ "225": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Sweater has an odd sleeve design that made the customer feel round."
+ },
+ "226": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Initially too big with a broken button, but exchanging for medium worked."
+ },
+ "227": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Beautiful fabric, but the cut was unflattering causing a return."
+ },
+ "228": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Sweater is nicely made, comfortable, and receives compliments."
+ },
+ "229": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric developed tiny pulls after one wear, leading to a return."
+ },
+ "230": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Material felt cheap and created an unflattering belly bulge, returned."
+ },
+ "231": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "High quality thick fabric, though pants resemble yoga pants."
+ },
+ "232": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Dress was huge, looked pregnant, and had poor style for short persons."
+ },
+ "233": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Dress is versatile, easily dressed up or down for occasions."
+ },
+ "234": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Too tight, looks cheap in person, and has dated beading."
+ },
+ "235": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Blazer fits nicely besides long sleeves needing minor alterations."
+ },
+ "236": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Cute embroidery but material is thin and waist tie is unusual."
+ },
+ "237": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Jeans have a great slimming fit, though slightly too long."
+ },
+ "238": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "High neck tie felt like a choking turtleneck."
+ },
+ "239": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Good material quality, but stitching and length did not fit chest."
+ },
+ "240": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Dress is way too big and long, forcing a return."
+ },
+ "241": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Likes material and fit after sizing up, but zipper is tight."
+ },
+ "242": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Item was huge and bulky, customer is returning it."
+ },
+ "243": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Second pair purchased, fits well after going up one size."
+ },
+ "244": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Poor material quality, unflattering nightgown shape, highly disappointed."
+ },
+ "245": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Drapes beautifully with a soft, pretty blue color."
+ },
+ "246": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Fits well, but too much bra shows through the lace."
+ },
+ "247": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Pants discolored and stained completely after the first wash."
+ },
+ "248": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Runs very big like a tent, customer will return it."
+ },
+ "249": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Great colors and collar, but body of vest is too small."
+ },
+ "250": {
+  "sentiment": "Negative",
+  "topic": "Price & Value",
+  "churn_risk": "High",
+  "reason": "Poor fit, cheap material for the price, returned."
+ },
+ "251": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Extremely comfortable and soft, exchanging only due to a small nick."
+ },
+ "252": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Lining stops too high making it look cheap, returning item."
+ },
+ "253": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Flattering fit and holds up extremely well over years."
+ },
+ "254": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Fit like a potato sack and unflattering, returning item."
+ },
+ "255": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too wide and swingy, made her look pregnant, returned."
+ },
+ "256": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Wonderfully comfortable, well made, and gets many compliments."
+ },
+ "257": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Great design and colors, but sizing is way too small."
+ },
+ "258": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Comfy and great quality, but returned because lapels were too wide."
+ },
+ "259": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Dress design differed from photos with unexpected belt and gapping."
+ },
+ "260": {
+  "sentiment": "Positive",
+  "topic": "Price & Value",
+  "churn_risk": "Low",
+  "reason": "Favorite expensive skinny jeans, totally worth the cost."
+ },
+ "261": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Item is way too big and fits like a tent."
+ },
+ "262": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric pilled quickly, developed a seam snag, and lacks tags."
+ },
+ "263": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loved the shorts, true to size, user accidentally ruined them."
+ },
+ "264": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Difficult to put on with a short rise and tight fit."
+ },
+ "265": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Bow fell off before wearing, small size, and missing pockets."
+ },
+ "266": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Nice color and work, but runs a little large."
+ },
+ "267": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Comfortable and flattering despite slightly large arm holes."
+ },
+ "268": {
+  "sentiment": "Negative",
+  "topic": "Price & Value",
+  "churn_risk": "High",
+  "reason": "Too expensive for thin unlined fabric, returning it."
+ },
+ "269": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Extremely cute and very comfortable dress getting lots of use."
+ },
+ "270": {
+  "sentiment": "Negative",
+  "topic": "Delivery & Service",
+  "churn_risk": "High",
+  "reason": "Wrinkly fabric and received a previously worn, hairy returned dress."
+ },
+ "271": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Shrunk drastically to toddler size after washing."
+ },
+ "272": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Comfortable but feels like cheap thin t-shirt material."
+ },
+ "273": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Metallic threads made the top too shimmery in person."
+ },
+ "274": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Nice print, soft flowing fabric, and unique baseball cut."
+ },
+ "275": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Great knit quality but way too huge and awkward fit."
+ },
+ "276": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Really cute, soft, and comfy though it runs very big."
+ },
+ "277": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Runs extremely large, but kept it after getting it tailored."
+ },
+ "278": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Comfortable tee shirt material and received lots of compliments."
+ },
+ "279": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Ordered wrong size and it ran too big."
+ },
+ "280": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Soft fabric, but returned because the sleeve cuff was too tight."
+ },
+ "281": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Customer is disappointed and returning the item because it is too short."
+ },
+ "282": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Poor pocket placement ruins the look, forcing a return despite good fabric."
+ },
+ "283": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Customer loves the blouse print, softness, and flowy design."
+ },
+ "284": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Dry cleaning completely ruined the color and dissolved fabric."
+ },
+ "285": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Strange armhole and bodice fit led to returning the item."
+ },
+ "286": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Bought multiple tops because they are soft, breezy, and versatile."
+ },
+ "287": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Leggings are very well constructed and beautiful."
+ },
+ "288": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Pants lack stretch and fit tight, but sizes are sold out for exchange."
+ },
+ "289": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Armholes are way too big, exposing the bra completely."
+ },
+ "290": {
+  "sentiment": "Neutral",
+  "topic": "Price & Value",
+  "churn_risk": "Medium",
+  "reason": "Not made for petite figures and not worth the full price."
+ },
+ "291": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Flattering shirt for work, though slightly sheer."
+ },
+ "292": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Huge armholes on petite frame led to disappointment."
+ },
+ "293": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Super comfortable, soft, and versatile summer jumpsuit."
+ },
+ "294": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Beautiful item with true-to-picture color and nice details."
+ },
+ "295": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too boxy, hit too short, and not worth alteration costs."
+ },
+ "296": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Item lacks structure and fits more like a boxy cardigan than a jacket."
+ },
+ "297": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits snug and runs small, but keeper due to nice quality and color."
+ },
+ "298": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Super comfortable, versatile, and casual dress."
+ },
+ "299": {
+  "sentiment": "Positive",
+  "topic": "Color",
+  "churn_risk": "Low",
+  "reason": "Loves the bright, cheery, and complementary pastel colors."
+ },
+ "300": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Jacket has great saturated color, soft fabric, and flattering fit."
+ },
+ "301": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Customer loves the shirt despite being a bit thin and tight."
+ },
+ "302": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Returned due to deep v-neck, clingy back, and unflattering fit."
+ },
+ "303": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loved the pretty blouse, print, and overall great fit."
+ },
+ "304": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Pants were ridiculously long and had a small waistband."
+ },
+ "305": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Disliked fabric quality and boxy fit, not a fan."
+ },
+ "306": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Scratchy material and unflattering design made her look wide."
+ },
+ "307": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Returned because sizing was too large and unlined skirt disappointed."
+ },
+ "308": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Very comfortable and cute pattern despite slightly voluminous sleeves."
+ },
+ "309": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Too flowing instead of straight cut, returning the item."
+ },
+ "310": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric clung, too flimsy, and overpriced for the poor flow."
+ },
+ "311": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Loves the weight of the sweater for multiple seasons."
+ },
+ "312": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Short and boxy, but keeping because it is versatile."
+ },
+ "313": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the dress and how cute it looks."
+ },
+ "314": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Tight in chest so exchanged for medium, cute top otherwise."
+ },
+ "315": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too tight in calves and closure, didn't work out."
+ },
+ "316": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Returned because upper arms were too tight in the lace."
+ },
+ "317": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Perfect summer romper with soft fabric, great color and fit."
+ },
+ "318": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Loved the material but not keeping due to lack of support."
+ },
+ "319": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Well made, good stitching and color, just a bit short."
+ },
+ "320": {
+  "sentiment": "Negative",
+  "topic": "Comfort",
+  "churn_risk": "High",
+  "reason": "Returned because acrylic material was too itchy around neck."
+ },
+ "321": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric quality has declined, stretching out too much after wearing."
+ },
+ "322": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Shirt is very comfortable and flattering for a fuller figure."
+ },
+ "323": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Item is completely see-through, looking like a potato sack."
+ },
+ "324": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Sweater is lightweight and the medium size fits perfectly."
+ },
+ "325": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Awful fit, made customer look heavier and swallowed them; returned."
+ },
+ "326": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Cute styling but cheap quality, catches lint, and curls at hem."
+ },
+ "327": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Top arrived with a grease spot and a small hole."
+ },
+ "328": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Good quality and pretty, but runs large in the top."
+ },
+ "329": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Lacks style, smocking just hung, had to return the dress."
+ },
+ "330": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "True to size but arm pit area is tight and pinches; returned."
+ },
+ "331": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Cute look, but fabric is extremely thin and forms snags easily."
+ },
+ "332": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Dress is too heavy, buttons have no give and cracked; returning."
+ },
+ "333": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Design flaw prevents raising arms, dress has no shape."
+ },
+ "334": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Extremely cheap polyester material and horrific stitching."
+ },
+ "335": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Item is unforgiving to even the smallest imperfections."
+ },
+ "336": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Great fabric and color, but fits like a potato sack."
+ },
+ "337": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Cute top with flattering neck cut and nice color variation."
+ },
+ "338": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Great neutral work top, not sheer, comfortable double layer fabric."
+ },
+ "339": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute and well made, but runs very small in the bust."
+ },
+ "340": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Pretty top but looked maternity-ish, so it was returned."
+ },
+ "341": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Customer returned pants due to poor colorfastness and stretching issues."
+ },
+ "342": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Returning cheap viscose top that won't hold shape."
+ },
+ "343": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the beautiful design, classy look, and perfect petite fit."
+ },
+ "344": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Customer loves the dress, amazing quality, and versatile petite sizing."
+ },
+ "345": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Item is way too huge and long, poor quality and value."
+ },
+ "346": {
+  "sentiment": "Negative",
+  "topic": "Comfort",
+  "churn_risk": "Medium",
+  "reason": "Bra band is extremely small, tight, and presses into skin uncomfortably."
+ },
+ "347": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Sweater coat fits true to size and customer loves it."
+ },
+ "348": {
+  "sentiment": "Positive",
+  "topic": "Color",
+  "churn_risk": "Low",
+  "reason": "Customer loves the blue color and perfect fit."
+ },
+ "349": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Top is okay, cute and soft, but rides up and is transparent."
+ },
+ "350": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Begrudgingly returning because sleeve length makes it look too small."
+ },
+ "351": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Shirt was too short in the torso and sides."
+ },
+ "352": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cardigan has a perfect fit, lovely color, and great quality."
+ },
+ "353": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Culottes are unflattering on curves and make hips look larger."
+ },
+ "354": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Nice dress for transitional seasons."
+ },
+ "355": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Dress runs true to size with beautiful, thicker material."
+ },
+ "356": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Item was boxy, fit like a sack, and had poor design features."
+ },
+ "357": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Ran small and short, customer is returning the item."
+ },
+ "358": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Great fabric and structured leggings."
+ },
+ "359": {
+  "sentiment": "Negative",
+  "topic": "Price & Value",
+  "churn_risk": "High",
+  "reason": "Top is see-through, low quality, and not worth the price."
+ },
+ "360": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Thin, scratchy knit that falls apart; returning immediately."
+ },
+ "361": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Inconsistent sizing between top and hips across multiple sizes."
+ },
+ "362": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Runs large; customer needs to return for a smaller size."
+ },
+ "363": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Runs small, poor polyester material, and looks worse than online."
+ },
+ "364": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Peach blouse fabric tore away from the cuff easily."
+ },
+ "365": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Color transferred to skin and undergarments, hard to wash off."
+ },
+ "366": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Horrible fit and confusing inner camisole construction."
+ },
+ "367": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Attached t-shirt sleeves limit layering; returning the item."
+ },
+ "368": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Good quality and unique, though it runs slightly small."
+ },
+ "369": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Improperly sewn asymmetrical hem, item is being returned."
+ },
+ "370": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Versatile, comfortable, and fits perfectly."
+ },
+ "371": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Material is too delicate and is already fraying."
+ },
+ "372": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Gorgeous color, beautiful details, and lightweight material."
+ },
+ "373": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Color and darts differed from pictures, poor bust fit."
+ },
+ "374": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Did not fit the bust properly and lacks built-in support."
+ },
+ "375": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Top runs very narrow and resembles a tent; returning for medium."
+ },
+ "376": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too big overall, voluminous, and has a maternity-like look."
+ },
+ "377": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "True to size, soft, thick, warm, and comfortable."
+ },
+ "378": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Item arrived with a strong, hard-to-remove gasoline smell."
+ },
+ "379": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Extremely mis-sized (XL looked like an XS); returning."
+ },
+ "380": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Pants stretched out significantly after wear, becoming too baggy."
+ },
+ "381": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Bulky sweater coat with an odd, unflattering shape."
+ },
+ "382": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits like a glove, very flattering and good quality."
+ },
+ "383": {
+  "sentiment": "Negative",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "Washed out with light spots easily, wasting money."
+ },
+ "384": {
+  "sentiment": "Neutral",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Super soft and comfy pajamas, but very baggy and unattractive."
+ },
+ "385": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Drapes beautifully, fits true to size, highly recommended."
+ },
+ "386": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Horrible fit, not true to size, tight camisole underneath."
+ },
+ "387": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too tight from the waist down, forcing a return."
+ },
+ "388": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Thin ribbed cotton, poor fit, returned."
+ },
+ "389": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Thin material showing lumps, tight sleeves, looks inexpensive."
+ },
+ "390": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Incorrect inseam description, forced to return multiple pairs."
+ },
+ "391": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Beautiful pattern, easy fix for sheer fabric with a slip."
+ },
+ "392": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Flattering and soft top, though prone to pilling."
+ },
+ "393": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Extremely comfortable, simple and nice shirt."
+ },
+ "394": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Super tight arms, resulted in a return."
+ },
+ "395": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Beautiful sweater but strangely cut and unflattering."
+ },
+ "396": {
+  "sentiment": "Positive",
+  "topic": "Color",
+  "churn_risk": "Low",
+  "reason": "Nice red color and good regular size fit."
+ },
+ "397": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Well-shaped tee that enhances waist without clinging."
+ },
+ "398": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Great pants and amazing fabric, though they run big."
+ },
+ "399": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Shorter and less detailed than expected; given away."
+ },
+ "400": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Shoulder puff, cheap buttons, and wrong waist placement."
+ },
+ "401": {
+  "sentiment": "Neutral",
+  "topic": "Color",
+  "churn_risk": "High",
+  "reason": "High quality and loved fit, but returned due to muted colors."
+ },
+ "402": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Comfy with good support, but cups show with wide neck shirts."
+ },
+ "403": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Very cute and comfy jacket, fits well despite slightly long sleeves."
+ },
+ "404": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Fit like a sack, way too long, revealing armpits; returned."
+ },
+ "405": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Cozy, flattering mock neck and good fit, though sheds slightly."
+ },
+ "406": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Very comfortable and soft, versatile blazer running slightly small."
+ },
+ "407": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Beautiful sweater but very wide, itchy, and too big for small frame."
+ },
+ "408": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Fun to wear and gets compliments, minor design flaw with shoulder straps."
+ },
+ "409": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Well made and pretty, but runs small and returned because it was unflattering."
+ },
+ "410": {
+  "sentiment": "Neutral",
+  "topic": "Price & Value",
+  "churn_risk": "High",
+  "reason": "Beautiful trench but returned due to high price and hand-wash upkeep."
+ },
+ "411": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Sizing is completely off, felt much smaller than labeled; very disappointed."
+ },
+ "412": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Pretty, unique, well made top; sized down for an oversized look."
+ },
+ "413": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Loves color and comfort, but top is too blousy at the bottom."
+ },
+ "414": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "So soft, high quality, and fits great even when sized up."
+ },
+ "415": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Runs small, short top piece, wrong color; total failure."
+ },
+ "416": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Top was too large and unflattering; had to return petite size."
+ },
+ "417": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Nice jeans, but jewels make them heavy and potentially trendy/short-lived."
+ },
+ "418": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Poor cut and proportions made wearer look larger; total failure."
+ },
+ "419": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Horrible, heavy, cheap material that does not flow; returning."
+ },
+ "420": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Nice embroidery and color, but noticeable extra room in the waist."
+ },
+ "421": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Jeans pilled quickly after a few wears, terrible denim blend quality."
+ },
+ "422": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the gorgeous blouse details, runs slightly wide."
+ },
+ "423": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Flattering, soft, and has plenty of room."
+ },
+ "424": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Super short and boxy, returning it."
+ },
+ "425": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Sized up successfully, comfortable, and loves the dress."
+ },
+ "426": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Cut was wide, short, and crooked; unwearable after washing."
+ },
+ "427": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Liked fabric and embroidery, but fit made her look wide."
+ },
+ "428": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Shoulders sheer and transparent, felt lower quality."
+ },
+ "429": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Gorgeous top with stiff fabric that didn't suit her shoulders."
+ },
+ "430": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Downsized successfully for a tailored, great fit."
+ },
+ "431": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Good quality embellishments and construction, slightly large."
+ },
+ "432": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Strange fit, long string, and small cups for the size."
+ },
+ "433": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Puckered at lower back, returned due to fit and color issues."
+ },
+ "434": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Feminine and pretty dress, minor arm hole adjustment needed."
+ },
+ "435": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Ridiculously oversized like a bed sheet, horrible design."
+ },
+ "436": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too short and tight, had to return."
+ },
+ "437": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Asymmetrical waist gathering was unflattering, returning it."
+ },
+ "438": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Way too much fabric like a tent, tight arm holes."
+ },
+ "439": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Leggings are completely see-through."
+ },
+ "440": {
+  "sentiment": "Neutral",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Cute top, but the front neck feels a bit restrictive."
+ },
+ "441": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Top is soft and well made, but unflattering and boxy."
+ },
+ "442": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Gorgeous dress and fit, but arrived missing a button."
+ },
+ "443": {
+  "sentiment": "Neutral",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Stunning and soft, but arrived with holes and delicate fabric."
+ },
+ "444": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Arrived very wrinkled, poor fit, and high maintenance."
+ },
+ "445": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Soft, comfy, pretty, and fits flatteringly as a cover up."
+ },
+ "446": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Amazing, comfortable, high quality dress with great fabric."
+ },
+ "447": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Item stained furniture and shirt, ruining them completely."
+ },
+ "448": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Sweater is gorgeously made but ridiculously huge; returning."
+ },
+ "449": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Stunning velvet dress with a fun and playful style."
+ },
+ "450": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits loose with good material, will buy other colors."
+ },
+ "451": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Sweater was way too low in front and hung near knees."
+ },
+ "452": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Poncho looked like a stretched out emergency blanket."
+ },
+ "453": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Cute lace details, flattering cut, and perfect petite fit."
+ },
+ "454": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Blouse is totally sheer, unlike photo; returning."
+ },
+ "455": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Stunning, flattering, versatile, and very comfortable dress."
+ },
+ "456": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Missing slip, totally sheer fabric, and humongous sizing."
+ },
+ "457": {
+  "sentiment": "Positive",
+  "topic": "Color",
+  "churn_risk": "Low",
+  "reason": "Color and fit are much prettier than photographed."
+ },
+ "458": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Unflattering colors, drab look, and uncomfortable waist placement."
+ },
+ "459": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves everything about the dress and gets constant compliments."
+ },
+ "460": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Pattern was sewn crooked on multiple returned swimsuits."
+ },
+ "461": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Customer is returning the item because it is way too long."
+ },
+ "462": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Poor fit with a loose armpit area and awkward neckline."
+ },
+ "463": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Buttons fell off before wearing, causing immense disappointment."
+ },
+ "464": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the color, fit, and elegant smocking detail."
+ },
+ "465": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Strange fit, tight bust, falling-off arms, and must be returned."
+ },
+ "466": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Size 12 skirt was tiny and is being returned."
+ },
+ "467": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Printed design looks cheap instead of embroidered, resulting in a return."
+ },
+ "468": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Stunning color and great quality, very pleased with the dress."
+ },
+ "469": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Soft, comfortable knit tunic that is easy to wear."
+ },
+ "470": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Kept the item despite strange fit and thin material."
+ },
+ "471": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Fragile, see-through material with poor quality relative to price."
+ },
+ "472": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Extremely comfortable, soft lounge pants that fit great."
+ },
+ "473": {
+  "sentiment": "Negative",
+  "topic": "Price & Value",
+  "churn_risk": "High",
+  "reason": "Runs small, looked different than photos, and was overpriced; returned."
+ },
+ "474": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Loves the dress overall despite the sleeves being much shorter than pictured."
+ },
+ "475": {
+  "sentiment": "Neutral",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Likes the body shape and color, but dislikes the overly big, flowy sleeves."
+ },
+ "476": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Perfect go-to shirt with a flattering fit and washes well."
+ },
+ "477": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Good quality fabric, but hit at an odd waist spot making it look bulky."
+ },
+ "478": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Unflattering armhole cuts made the expensive dress a deal-breaker."
+ },
+ "479": {
+  "sentiment": "Neutral",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Comfortable and cute swimsuit, but the cups did not work for her chest."
+ },
+ "480": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Great quality and fabric, but wore like a sack and was returned."
+ },
+ "481": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Returned item because neckline and arm holes were too low."
+ },
+ "482": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Looked unflattering on curves, wrinkled, and not worth the price."
+ },
+ "483": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Customer loves the soft lace, lightweight feel, and versatility."
+ },
+ "484": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Unlined, cheap fabric, poor quality for the price, returning."
+ },
+ "485": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Well made, nice finish, and goes well with high-waisted bottoms."
+ },
+ "486": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Fabric wore thin and developed holes quickly, total waste of money."
+ },
+ "487": {
+  "sentiment": "Positive",
+  "topic": "Comfort",
+  "churn_risk": "Low",
+  "reason": "Very comfortable cami with nicely designed straps in back."
+ },
+ "488": {
+  "sentiment": "Neutral",
+  "topic": "Price & Value",
+  "churn_risk": "Medium",
+  "reason": "Cute top and true to size, but returned due to high price."
+ },
+ "489": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Pants ran super big and would not stay up."
+ },
+ "490": {
+  "sentiment": "Positive",
+  "topic": "Size & Fit",
+  "churn_risk": "Low",
+  "reason": "Fits perfectly, durable material, not see-through, highly recommended."
+ },
+ "491": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Arrived damaged with a broken button and unraveled thread, returning."
+ },
+ "492": {
+  "sentiment": "Positive",
+  "topic": "Quality & Material",
+  "churn_risk": "Low",
+  "reason": "Tights are amazing and durable for multiple seasons."
+ },
+ "493": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "High",
+  "reason": "Unlined, bad design, poor weight for the price point."
+ },
+ "494": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Runs small, weird proportions, unlined front."
+ },
+ "495": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Fitting is very off, stiff fabric, inconsistent sizing across options."
+ },
+ "496": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "High",
+  "reason": "Too short for tall ladies, poor quality, getting returned."
+ },
+ "497": {
+  "sentiment": "Negative",
+  "topic": "Size & Fit",
+  "churn_risk": "Medium",
+  "reason": "Upper part fits poorly and back bodice does not lie flat."
+ },
+ "498": {
+  "sentiment": "Negative",
+  "topic": "Quality & Material",
+  "churn_risk": "Medium",
+  "reason": "Inconsistent sizing and white interior skirt lining looks cheap."
+ },
+ "499": {
+  "sentiment": "Positive",
+  "topic": "Style & Look",
+  "churn_risk": "Low",
+  "reason": "Made the wedding outfit perfect."
+ },
+ "500": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "Medium",
+  "reason": "Great color but frumpy fit makes it look like maternity wear."
+ },
+ "111": {
+  "sentiment": "Negative",
+  "topic": "Style & Look",
+  "churn_risk": "High",
+  "reason": "Customer is returning the item due to a bad design flaw."
+ }
+}

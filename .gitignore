@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+Womens Clothing E-Commerce Reviews.csv
+project8_dashboard_old.pbix
