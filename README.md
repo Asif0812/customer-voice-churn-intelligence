@@ -6,7 +6,7 @@ Turns raw customer reviews into churn-risk insight, with \*\*no machine-learning
 
 
 
-\*\*Live app:\*\* https://YOUR-APP-LINK.streamlit.app
+\*\*Live app:\*\* https://customer-voice-churn.streamlit.app/
 
 
 
@@ -337,6 +337,20 @@ make\_accuracy\_sheet.py   build the blind labelling sheet
 score\_accuracy.py        compare manual labels with Gemini tags
 
 check\_hidden\_risk.py     read the hidden-risk reviews' text
+
+show_reviews.py          print the full text of chosen reviews (helper)
+
+sample_500.csv           the 500-review balanced sample
+
+tagged_500.csv           reviews with Gemini's tags (used by the app)
+
+tagged_results.json      raw tagging results saved after each batch
+
+voice_churn.db           SQLite database
+
+accuracy_*.csv / .xlsx   blind labelling sheet, answer key and results
+
+churn_dark_theme.json    Power BI dark theme
 
 powerbi\_data/            query results used by Power BI
 
